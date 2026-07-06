@@ -32,9 +32,16 @@ The network is structured to separate public-facing entry points cleanly from se
 ## 2. Configuration & Verification Results
 Upon execution of the network build, the core foundation successfully verified the following components:
 
-**VPC Topology Active:** The top-level Corp-VPC (10.0.0.0/16) successfully provisioned.
+**VPC Topology Active:** The top-level Core-VPC (10.0.0.0/16) successfully provisioned.
 
 **Subnet Routing Verification:** Custom route tables mapped public subnets to the Internet Gateway and private subnets exclusively to the NAT Gateway.
+
+#
+
+**VPC Resource Map:**
+![VPC](Images/vpc.png)
+
+
 
 
 
